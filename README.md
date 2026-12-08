@@ -18,6 +18,10 @@ Ready-made data tools that run on Apify. Fill in a form, click Start, and downlo
 
 Prices are for the Apify free plan; paid plans pay less.
 
+### Sports betting odds
+
+Match results joined to bookmaker odds, one row per match: final score, closing odds per bookmaker with the time each was set, opening odds on request, and implied probabilities with the margin removed, for finished matches, fixtures and past seasons. For betting modellers, closing-line-value and value-bet research, analysts and odds or tipster sites. $3.00 per 1,000 matches. **[All sports odds tools](https://aurelix-dko.pages.dev/tools/sports-betting-odds/)**: [Soccer](https://apify.com/aurelix/soccer-odds-scraper), [Basketball](https://apify.com/aurelix/basketball-odds-scraper), [Ice hockey](https://apify.com/aurelix/hockey-odds-scraper), [Baseball](https://apify.com/aurelix/baseball-odds-scraper), [Tennis](https://apify.com/aurelix/tennis-odds-scraper).
+
 ### More
 
 - All tools: **[aurelix-dko.pages.dev/tools](https://aurelix-dko.pages.dev/tools/)**
